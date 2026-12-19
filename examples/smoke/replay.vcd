@@ -1,0 +1,22 @@
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb $end
+$var wire 4 ! g_magnitude [3:0] $end
+$var wire 4 " d_magnitude [3:0] $end
+$var reg 4 # i_a [3:0] $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1000 #
+b1111 "
+b1000 !
+$end
+#1000

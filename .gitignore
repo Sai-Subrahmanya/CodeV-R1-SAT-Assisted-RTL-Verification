@@ -1,0 +1,19 @@
+# Local environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated run directories and compiler output
+/build/
+/out/
+*.vvp
+
+# Private configuration and editor files
+.env
+.env.*
+.codex/
+.agents/
+.ssh/
+.aws/
+.vscode/
+.DS_Store

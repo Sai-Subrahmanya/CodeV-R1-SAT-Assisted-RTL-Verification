@@ -1,0 +1,8 @@
+[timestart] 0
+*-6 500
+[signals_width] 245
+[sst_expanded] 0
+@22
+tb.i_a[3:0]
+tb.g_magnitude[3:0]
+tb.d_magnitude[3:0]

@@ -1,0 +1,6 @@
+{
+  "reference_top": "Reference",
+  "candidate_top": "Candidate",
+  "inputs": {"a": 4},
+  "outputs": {"magnitude": 4}
+}

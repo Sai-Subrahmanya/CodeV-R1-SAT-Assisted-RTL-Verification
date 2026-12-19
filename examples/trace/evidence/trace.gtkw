@@ -1,0 +1,12 @@
+[timestart] 0
+*-11.5 30000
+[sst_width] 260
+[signals_width] 240
+@22
+trace_demo.a[3:0]
+trace_demo.expected[3:0]
+trace_demo.observed[3:0]
+@28
+trace_demo.dut.minimum
+@22
+trace_demo.dut.nominal[3:0]

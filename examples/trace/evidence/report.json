@@ -1,0 +1,41 @@
+{
+  "module": "Candidate",
+  "source_file": "faulty.sv",
+  "verifier_verdict": "FUNCTIONAL_MISMATCH",
+  "scope": "Defined combinational input domain",
+  "findings": [
+    {
+      "inputs": {
+        "a": 8
+      },
+      "output": "magnitude",
+      "expected": 8,
+      "observed": 15,
+      "provenance": "SAT witness independently replayed with Icarus Verilog",
+      "description": "At a=0x8, the specification requires Candidate.magnitude to be 0x8, but the implementation drives 0xf: bits selected by mask 0x7 are asserted when they should be clear. The recorded simulation has trace_demo.dut.minimum=1, so line 10 selects `4'hf` while the output is 0xf. The unselected signal nominal holds the required value 0x8 at this sample.",
+      "location_status": "relevant_region",
+      "regions": [
+        {
+          "line": 10,
+          "end_line": 10,
+          "signal": "magnitude",
+          "source": "assign magnitude = minimum ? 4'hf : nominal;",
+          "category": "conditional selection",
+          "guidance": "Check the selector and the value of the branch selected at the failing input."
+        }
+      ],
+      "uncertainty": "The listed code is a debugging region. The witness does not establish which operation is faulty.",
+      "root_cause": "unconfirmed",
+      "trace": {
+        "description": "The recorded simulation has trace_demo.dut.minimum=1, so line 10 selects `4'hf` while the output is 0xf. The unselected signal nominal holds the required value 0x8 at this sample.",
+        "instance": "trace_demo.dut",
+        "time": 40000,
+        "timescale": "1ps",
+        "selector": "minimum",
+        "value": 1,
+        "root_cause": "unconfirmed"
+      }
+    }
+  ],
+  "summary": "Confirmed functional discrepancy on the recorded input evidence."
+}

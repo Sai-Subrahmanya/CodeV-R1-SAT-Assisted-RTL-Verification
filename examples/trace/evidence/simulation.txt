@@ -1,0 +1,4 @@
+TRACE a=0 expected=0 observed=0 minimum=0 nominal=0
+TRACE a=3 expected=3 observed=3 minimum=0 nominal=3
+TRACE a=d expected=3 observed=3 minimum=0 nominal=3
+TRACE a=8 expected=8 observed=f minimum=1 nominal=8

@@ -1,0 +1,85 @@
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module trace_demo $end
+$var wire 4 ! observed [3:0] $end
+$var wire 4 " expected [3:0] $end
+$var reg 4 # a [3:0] $end
+$scope module dut $end
+$var wire 4 $ a [3:0] $end
+$var wire 4 % nominal [3:0] $end
+$var wire 1 & minimum $end
+$var wire 4 ' magnitude [3:0] $end
+$scope module core $end
+$var wire 4 ( a [3:0] $end
+$var wire 4 ) magnitude [3:0] $end
+$upscope $end
+$upscope $end
+$scope module reference $end
+$var wire 4 * a [3:0] $end
+$var wire 4 + magnitude [3:0] $end
+$upscope $end
+$scope task sample $end
+$var reg 4 , stimulus [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 ,
+b0 +
+b0 *
+b0 )
+b0 (
+b0 '
+0&
+b0 %
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#10000
+b11 !
+b11 '
+b11 %
+b11 )
+b11 "
+b11 +
+b11 #
+b11 $
+b11 (
+b11 *
+b11 ,
+#20000
+b11 !
+b11 '
+b11 %
+b11 )
+b11 "
+b11 +
+b1101 #
+b1101 $
+b1101 (
+b1101 *
+b1101 ,
+#30000
+b1000 %
+b1000 )
+b1000 "
+b1000 +
+b1111 !
+b1111 '
+1&
+b1000 #
+b1000 $
+b1000 (
+b1000 *
+b1000 ,
+#40000

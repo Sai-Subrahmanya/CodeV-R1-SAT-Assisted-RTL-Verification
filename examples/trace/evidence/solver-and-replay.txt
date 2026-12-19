@@ -1,0 +1,7 @@
+SAT solving finished - model found:
+
+  Signal Name             Dec       Hex           Bin
+  --------------- ----------- --------- -------------
+  \i_a                      8         8          1000
+
+PAIR 0 magnitude 1000 1111

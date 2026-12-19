@@ -1,0 +1,1 @@
+Interpret a as a four-bit two's-complement integer. Drive magnitude with its unsigned absolute value.

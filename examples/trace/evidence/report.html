@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functional verification report</title>
+<style>
+body {background:#fff;color:#222;font:15px/1.4 Arial,sans-serif;max-width:1050px;margin:22px auto;padding:0 18px}
+h1 {font-size:22px;margin:0 0 10px} h2 {font-size:17px;margin:15px 0 6px}
+table {border-collapse:collapse;width:100%;table-layout:fixed}
+th,td {border:1px solid #b9b9b9;padding:6px 9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th {width:225px;font-weight:bold} td {white-space:pre-wrap}
+.code {font-family:Consolas,monospace} .status {color:#821919;font-weight:bold}
+</style></head><body><h1>Functional verification report</h1>
+<table><tr><th scope="row">Verification status</th><td class="status">FUNCTIONAL MISMATCH</td></tr><tr><th scope="row">Verification scope</th><td class="">Defined combinational input domain</td></tr><tr><th scope="row">Summary</th><td class="">Confirmed functional discrepancy on the recorded input evidence.</td></tr></table><h2>Finding 1</h2><table><tr><th scope="row">Module and affected signal</th><td class="">Candidate.magnitude</td></tr><tr><th scope="row">Triggering input</th><td class="">a = 0x8</td></tr><tr><th scope="row">Expected output</th><td class="">0x8</td></tr><tr><th scope="row">Actual output</th><td class="">0xf</td></tr><tr><th scope="row">Relevant source-code location</th><td class="code">faulty.sv, line 10 (conditional selection)
+assign magnitude = minimum ? 4&#x27;hf : nominal;</td></tr><tr><th scope="row">Error description</th><td class="">At the recorded input, the implementation produces the wrong output. The output incorrectly sets the bits in mask 0x7.</td></tr><tr><th scope="row">Observed operation</th><td class="">The recorded simulation has trace_demo.dut.minimum=1, so line 10 selects `4&#x27;hf` while the output is 0xf. The unselected signal nominal holds the required value 0x8 at this sample.</td></tr><tr><th scope="row">Suggested debugging investigation</th><td class="">Check the selector and the value of the branch selected at the failing input.</td></tr><tr><th scope="row">Diagnostic uncertainty</th><td class="">The listed code is a debugging region. The witness does not establish which operation is faulty.</td></tr><tr><th scope="row">Verification evidence</th><td class="">SAT witness independently replayed with Icarus Verilog</td></tr></table></body></html>
